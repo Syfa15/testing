@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List and Table</title>
+
+<style>
+  html {
+    scroll-behavior: smooth;
+    }
+
+  h1{
+    background-color: #F6339A;
+    color:black;
+    text-align: center;
+    border:2px dotted black;
+    }
+
+  header {
+    background-color: #FDA5D5;
+    padding:5px;
+    text-align: center;
+    }
+
+  h2 {
+    text-align: center;
+    }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    padding:10px;
+    }
+
+  nav a:hover {
+    text-decoration-thickness: 2px;
+    }
+
+  figure {
+    float: left;
+    width: 300px;
+    margin: 0 15px 10px 0;
+    }
+
+    .image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0; 
+    }
+    
+    figcaption {
+    text-align: left; 
+    font-size: 14px;
+    font-style: italic;
+    padding-top: 5px;
+    text-align: center;
+    }
+
+    .content {
+      text-align: justify;
+      font-size: 20px;
+    }
+    th, td {
+    border: 1px solid black;
+    padding: 20px;
+    }
+    footer {
+      background-color: pink;
+      text-align: center;
+    }
+
+  </style>
+
+</head>
+
+<body>
+<h1>Lily's Cake House</h1>
+    <header>
+        <div class="division1">
+            <h2>Product Management System</h2>
+            <nav aria-label="Main navigation">
+                <a href="E:\HTML Practices\Topic 9\Homepage.html">Homepage</a>
+                <a href="E:\HTML Practices\Topic 9\List of Product.html">List of Product</a>
+                <a href="E:\HTML Practices\Topic 9\Stock 1.html">Stock Management - Coffee</a>
+                <a href="E:\HTML Practices\Topic 9\Stock 2.html">Stock Management - Cake</a>
+            </nav>
+        </div>
+    </header> 
+
+
+<section id="about">
+<h2>About Shop</h2>
+
+      <figure>
+        <img src="E:\HTML Practices\Topic 9\Homepage.png" alt="lily cake house" class="image">
+      </figure>
+
+<p class="content">Lily's Cake House was established with a passion for baking and a dream of bringing happiness to people through delicious and beautifully crafted cakes. Inspired by the belief that every celebration deserves something special, Lily's Cake House was created to offer delightful homemade-style cakes, cupcakes, pastries, and other sweet treats for customers of all ages.</p>
+
+<p class="content">What started as a small baking passion gradually developed into a cake business dedicated to quality, creativity, and customer satisfaction. With love and dedication in every recipe, Lily's Cake House aims to create delicious products using carefully selected ingredients and attractive cake designs.Over time, Lily's Cake House has focused on providing a variety of cakes for different occasions, including birthdays, weddings, anniversaries, family gatherings, festive celebrations, and special events. Each cake is prepared with attention to detail to ensure that customers receive not only a delicious dessert but also a memorable experience.</p>
+
+<p class="content">Today, Lily's Cake House continues to grow as a bakery brand that values creativity, freshness, and customer relationships. The business believes that cakes are more than just desserts; they represent happiness, appreciation, friendship, and unforgettable moments shared with loved ones. With the slogan "Bake Happiness, One Cake at a Time," Lily's Cake House is committed to making every celebration sweeter through quality baking, beautiful creations, and excellent customer service.</p>
+</section>
+
+<h3>List of the Cake in Lily's Cake House</h3>
+
+<table border="1">
+    <tr>
+        <th>List of Cake</th>
+        <th>List of Coffee</th>
+    </tr>
+
+    <tr>
+        <td>Chocolate Cake</td>
+        <td>Capucinno</td>
+    </tr>
+
+    <tr>
+        <td>Almond Cake</td>
+        <td>Caffe latte</td>
+    </tr>
+
+    <tr>
+        <td>Strawbery Shortcake</td>
+        <td>Café Mocha</td>
+    </tr>
+
+    <tr>
+        <td>Red Velvet Cake</td>
+        <td>Caramel Macchiato</td>
+    </tr>
+
+    <tr>
+        <td>Tiramisu Cake</td>
+        <td>Brown Sugar Latte</td>
+    </tr>
+    <tr>
+        <td>Matcha Cake</td>
+        <td>Iced Mocha</td>
+    </tr>
+</table>
+
+
+<footer>
+
+<div class="footer">
+<p>© lily's Cake House</p>
+</div>
+
+</footer>
+
+
+</body>
+</html>
